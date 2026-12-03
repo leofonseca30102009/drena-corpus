@@ -765,3 +765,9 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
   .prices-chips { gap: 12px; }
   .price-cards { gap: 20px; }
 }
+
+/* Título → conteúdo: mesmo respiro em todas as seções (antes 32–48px, colado). */
+:root { --head-gap: clamp(40px, 4.6vw, 68px); }
+.tools-head { margin-bottom: var(--head-gap); }
+.mod-cards, .prices .price-cards { margin-top: var(--head-gap); }
+.about-copy > h2 + p { margin-top: clamp(28px, 3vw, 40px); }
