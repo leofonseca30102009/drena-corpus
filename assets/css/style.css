@@ -665,3 +665,19 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
   .mod-cards { grid-template-columns: 1fr; gap: 16px; }
   .mod-card { aspect-ratio: 4 / 3.4; }
 }
+
+/* =====================================================================
+   Planos: faixa preta entre Horários e Treine acompanhado.
+   ===================================================================== */
+.prices { background: var(--ink); color: var(--bone); padding-block: var(--space); margin-top: clamp(56px, 7vw, 96px); }
+.prices .btn-ghost { color: var(--bone); box-shadow: inset 0 0 0 1.5px #4a4a52; }
+.price-cards { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.price-card { display: flex; flex-direction: column; background: var(--coal); border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(26px, 3vw, 36px); }
+.price-name { font: 800 clamp(26px, 2.4vw, 32px)/1 var(--display); text-transform: uppercase; letter-spacing: .01em; }
+.price-value { margin-top: 22px; font: 900 clamp(48px, 5vw, 64px)/1 var(--display); color: #fff; font-variant-numeric: tabular-nums; }
+.price-cur { font-size: .42em; font-weight: 700; margin-right: 6px; vertical-align: .9em; color: var(--mute); }
+.price-per { font: 500 16px/1 var(--body); color: var(--mute); margin-left: 4px; }
+.price-period { margin-top: 10px; color: var(--mute); font-size: 15.5px; }
+.price-card .btn { margin-top: 28px; }
+.prices .price-card .btn:hover { background: var(--red); box-shadow: none; color: #fff; }
+@media (max-width: 900px) { .price-cards { grid-template-columns: 1fr; gap: 14px; } }
