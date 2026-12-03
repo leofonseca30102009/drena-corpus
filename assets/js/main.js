@@ -117,10 +117,15 @@
   // CTA fixo no celular: aparece depois do hero e some perto do agendador.
   const sticky = $('#stickyCta');
   if (sticky && 'IntersectionObserver' in window) {
-    let heroVisible = true, bookingVisible = false;
-    const upd = () => sticky.classList.toggle('show', !heroVisible && !bookingVisible);
+    let heroVisible = true, bookingVisible = false, footerVisible = false, typing = false;
+    const upd = () => sticky.classList.toggle('show', !heroVisible && !bookingVisible && !footerVisible && !typing);
     new IntersectionObserver(([en]) => { heroVisible = en.isIntersecting; upd(); }).observe($('.hero'));
     new IntersectionObserver(([en]) => { bookingVisible = en.isIntersecting; upd(); }, { threshold: 0.05 }).observe($('#agendar'));
+    new IntersectionObserver(([en]) => { footerVisible = en.isIntersecting; upd(); }).observe($('.site-footer'));
+    // Some enquanto a pessoa digita: o teclado do celular empurraria o botão para cima dos campos.
+    const isField = el => el && el.matches && el.matches('input:not([type=radio]):not([type=file]), select, textarea');
+    document.addEventListener('focusin', e => { if (isField(e.target)) { typing = true; upd(); } });
+    document.addEventListener('focusout', e => { if (isField(e.target)) { typing = false; upd(); } });
   }
 
   /* ---------------- Utilidades ---------------- */

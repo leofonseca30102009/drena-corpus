@@ -771,3 +771,94 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
 .tools-head { margin-bottom: var(--head-gap); }
 .mod-cards, .prices .price-cards { margin-top: var(--head-gap); }
 .about-copy > h2 + p { margin-top: clamp(28px, 3vw, 40px); }
+
+/* =====================================================================
+   Revisão para celular: ritmo vertical menor, grades sem sobras,
+   botões na largura toda e nada vazando da tela.
+   ===================================================================== */
+@media (max-width: 640px) {
+  :root { --space: 72px; --head-gap: 32px; }
+  html { scroll-padding-top: 74px; }
+
+  /* Topo */
+  .hero { padding: 24px 0 56px; }
+  .lede { margin-top: 18px; font-size: 18px; }
+  .hero-actions { margin-top: 26px; gap: 10px; }
+  .hero-visual { margin-top: 12px; }
+  .hero-block { right: calc(-1 * var(--gut)); width: 66%; top: 10%; height: 80%; }
+  .hero-photo { width: 88%; }
+
+  /* Sobre */
+  .about-grid { gap: 32px; }
+  .about-copy > p { font-size: 16.5px; margin-top: 16px; }
+  .about-copy > h2 + p { margin-top: 22px; }
+  .about-facts { margin-top: 32px; }
+
+  /* Modalidades */
+  .mod-card { aspect-ratio: 1 / 1.1; }
+  .mod-line { font-size: 16px; }
+
+  /* Meta batida */
+  .goals-grid { row-gap: 44px; }
+  .goals-lede { font-size: 16.5px; }
+  .goal-form { gap: 24px; margin-top: 28px; }
+  .goal-types { gap: 8px; }
+  .goal-type span { min-height: 62px; padding: 12px 14px; font-size: 14.5px; }
+  .goal-type:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .goal-form .chips { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .goal-form .chip span { width: 100%; padding: 0 10px; }
+  .photo-btn { width: 100%; }
+  .goals-preview .story-actions { width: min(100%, 300px); }
+
+  /* Horários */
+  .hours { padding: 28px 24px; gap: 20px; }
+
+  /* Planos */
+  .prices { margin-top: var(--space); }
+  .prices-head { gap: 22px; }
+  .period-switch { display: flex; width: 100%; }
+  .period-switch label { flex: 1; }
+  .period-switch span { min-width: 0; }
+  .price-card, .price-card.is-featured { padding: 34px 22px; }
+  .price-card .btn { width: 100%; }
+  .prices-note { margin-top: 36px; }
+  .prices-chips { flex-direction: column; gap: 10px; }
+  .prices-chips li > a, .prices-chips li:not(:has(a)) { display: flex; width: 100%; padding: 12px 18px; }
+
+  /* Ferramentas */
+  .tools-head { gap: 10px; }
+  .tools-grid { gap: 16px; }
+  .tool { padding: 22px 18px; }
+  .tool-head { gap: 12px; margin-bottom: 22px; }
+  .tool-head .ic { width: 30px; height: 30px; }
+  .tool-head h3 { font-size: 30px; }
+  .tool .chips { display: grid; grid-template-columns: 1fr 1fr; }
+  .tool .chip span { width: 100%; padding: 0 10px; }
+  .tool .chips .chip:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  select { font-size: 16px; }
+  .result-top { align-items: flex-start; }
+
+  /* Agendador */
+  .booking-intro { min-height: 280px; padding: 24px 22px; }
+  .booking-intro-copy > p { font-size: 16px; }
+  .booker-wrap { padding: 24px 18px 26px; }
+  .step legend { font-size: 26px; }
+  .day span { min-height: 70px; }
+  .day b { font-size: 26px; }
+
+  /* Rodapé: espaço para o botão fixo não cobrir o fim da página */
+  .site-footer { padding-top: 44px; }
+  .footer-grid { gap: 28px; }
+  .footer-base { margin-top: 36px; padding-bottom: calc(90px + env(safe-area-inset-bottom)); }
+  .social a { min-height: 44px; }
+}
+@media (max-width: 340px) {
+  .display { font-size: 56px; }
+  .brand-name { font-size: 19px; }
+  .goal-types { grid-template-columns: 1fr; }
+  .goal-type:last-child:nth-child(odd) { grid-column: auto; }
+}
+
+/* Lista de escolhas do agendador sem o recuo padrão de <ol>. */
+.done-steps { padding: 0; margin-top: 0; list-style: none; }
+@media (max-width: 640px) { .done-steps { gap: 6px; margin-bottom: 20px; } .done-steps li { font-size: 14px; } }
