@@ -729,3 +729,18 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
 }
 .main-nav a { white-space: nowrap; }
 .zone-dark + .booking { margin-top: var(--space); }
+.prices + .zone-dark .tools { margin-top: 0; padding-top: 0; }
+
+/* Preços alinhados ao resto do site: título à esquerda, cartões na largura do conteúdo. */
+.prices { text-align: left; background: var(--ink); }
+.prices-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; }
+.prices-head .section-title { color: var(--bone); }
+.prices-head .period-switch { margin-top: 0; }
+.price-cards { max-width: none; margin-top: 32px; gap: 20px; }
+.price-card { text-align: center; border-radius: var(--r-lg); }
+.price-name { font: 800 clamp(26px, 2.4vw, 32px)/1 var(--display); text-transform: uppercase; letter-spacing: .01em; }
+.price-value { font-family: var(--display); font-weight: 900; text-transform: uppercase; letter-spacing: 0; font-size: clamp(46px, 4.4vw, 60px); }
+.is-featured .price-value { font-size: clamp(54px, 5.2vw, 72px); }
+.prices-note { margin-top: 36px; }
+.prices-chips { justify-content: flex-start; }
+@media (max-width: 900px) { .price-cards { max-width: none; } }

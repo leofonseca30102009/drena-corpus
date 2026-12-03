@@ -207,10 +207,12 @@
   <!-- PREÇOS -->
   <section class="prices" id="precos" aria-labelledby="prices-title">
     <div class="wrap">
-      <h2 id="prices-title" class="prices-title">Escolha seu plano</h2>
+      <div class="prices-head">
+      <h2 id="prices-title" class="section-title">Escolha seu plano</h2>
       <div class="period-switch" role="radiogroup" aria-label="Forma de pagamento">
         <label><input type="radio" name="periodo" value="mensal" checked><span>Mensal</span></label>
         <label><input type="radio" name="periodo" value="anual"><span>Anual</span></label>
+      </div>
       </div>
       <ul class="price-cards">
         <li class="price-card">
@@ -237,22 +239,6 @@
         <li><a href="#agendar"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Aula experimental:</strong> agende pelo site</span></a></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Musculação é o <strong>foco da casa</strong></span></li>
       </ul>
-    </div>
-  </section>
-
-  <!-- TRAGA UM AMIGO -->
-  <section class="friend" id="amigo" aria-labelledby="friend-title">
-    <div class="wrap friend-grid">
-      <img src="assets/img/amigo.jpg" alt="Aluna fazendo barra fixa" width="1000" height="1000" loading="lazy">
-      <div class="friend-copy">
-        <h2 id="friend-title" class="section-title">Treine acompanhado</h2>
-        <p>Mande o convite pronto para um amigo.</p>
-        <button class="btn btn-red btn-lg js-invite" type="button">
-          Convidar um amigo
-          <span class="btn-dot"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg></span>
-        </button>
-        <p class="fine" id="inviteFeedback" role="status"></p>
-      </div>
     </div>
   </section>
 
