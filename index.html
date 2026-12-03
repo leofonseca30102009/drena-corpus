@@ -54,9 +54,9 @@
       <ul>
         <li><a href="#academia">Academia</a></li>
         <li><a href="#modalidades">Modalidades</a></li>
-        <li><a href="#horarios">Horários</a></li>
         <li><a href="#precos">Preços</a></li>
         <li><a href="#ferramentas">Ferramentas</a></li>
+        <li><a href="#horarios">Horários</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
       <a class="btn btn-red nav-cta-mobile" href="#agendar">Agendar aula experimental</a>
@@ -97,8 +97,8 @@
       <img src="assets/img/forte.jpg" alt="Salão de musculação com halteres" width="1000" height="1100" loading="lazy">
       <div class="about-copy">
         <h2 id="about-title" class="section-title">A academia de<br><span class="red">Califórnia</span></h2>
-        <p>A Drena Corpus é uma academia de musculação em Califórnia&#8209;PR. O treino de força é o foco da casa: serve para quem quer emagrecer, ganhar massa ou só ficar mais forte.</p>
-        <p>Às segundas e quartas, a aula de dança muda o ritmo da academia. E para quem quer começar, a aula experimental é marcada direto pelo WhatsApp.</p>
+        <p>A Drena Corpus é uma academia de musculação em Califórnia&#8209;PR, feita para quem quer emagrecer, ganhar massa ou só ficar mais forte.</p>
+        <p>Às segundas e quartas, a aula de dança muda o ritmo da casa. Para começar, é só agendar uma aula experimental.</p>
         <dl class="about-facts">
           <div><dt>Abre às</dt><dd>05:30</dd><dd class="about-sub">de segunda a sexta</dd></div>
           <div><dt>Aberta</dt><dd>6 dias</dd><dd class="about-sub">por semana</dd></div>
@@ -137,73 +137,6 @@
     </div>
   </section>
 
-</div>
-
-  <!-- META BATIDA = STORY -->
-  <section class="goals" id="meta" aria-labelledby="goals-title">
-    <div class="wrap goals-grid">
-      <div class="goals-copy">
-        <h2 id="goals-title" class="section-title">Bateu a meta?<br><span class="red">Vira story.</span></h2>
-        <p class="goals-lede">Escolha a conquista, monte o story e poste.</p>
-        <form class="goal-form" id="goalForm" novalidate>
-          <fieldset class="field">
-            <legend>Meta</legend>
-            <div class="goal-types">
-              <label class="goal-type"><input type="radio" name="tipo" value="carga" checked><span><svg class="ic" aria-hidden="true"><use href="#i-dumbbell"/></svg>Carga nova</span></label>
-              <label class="goal-type"><input type="radio" name="tipo" value="semana"><span><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Semana completa</span></label>
-              <label class="goal-type"><input type="radio" name="tipo" value="dias"><span><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg>Dias seguidos</span></label>
-              <label class="goal-type"><input type="radio" name="tipo" value="meses"><span><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg>Meses de treino</span></label>
-              <label class="goal-type"><input type="radio" name="tipo" value="kg"><span><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg>Kg a menos</span></label>
-              <label class="goal-type"><input type="radio" name="tipo" value="danca"><span><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg>Aulas de dança</span></label>
-              <label class="goal-type"><input type="radio" name="tipo" value="outra"><span><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Outra meta</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="field">
-            <legend>Números</legend>
-            <div id="goalFields"></div>
-          </fieldset>
-          <fieldset class="field">
-            <legend>Foto <em>(opcional)</em></legend>
-            <div class="photo-row">
-              <label class="btn btn-ghost photo-btn"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><span id="photoLabel">Escolher foto</span><input type="file" id="goalPhoto" accept="image/jpeg,image/png,image/webp"></label>
-              <button class="link-btn" type="button" id="photoClear" hidden>Remover foto</button>
-            </div>
-            <p class="fine">Fica só no seu aparelho.</p>
-          </fieldset>
-          <div class="field-row two">
-            <label class="field"><span class="label">Seu nome ou @ <em>(opcional)</em></span><input type="text" id="goalName" maxlength="26" placeholder="@seuinstagram" autocomplete="off"></label>
-            <fieldset class="field">
-              <legend>Estilo</legend>
-              <div class="chips">
-                <label class="chip"><input type="radio" name="tema" value="vermelho" checked><span>Vermelho</span></label>
-                <label class="chip"><input type="radio" name="tema" value="preto"><span>Preto</span></label>
-                <label class="chip"><input type="radio" name="tema" value="claro"><span>Claro</span></label>
-              </div>
-            </fieldset>
-          </div>
-        </form>
-      </div>
-      <div class="goals-preview">
-        <div class="phone"><canvas id="goalCanvas" width="1080" height="1920" role="img" aria-label="Pré-visualização do seu story de meta batida"></canvas></div>
-        <p class="form-error" id="goalError" role="alert" hidden></p>
-        <div class="story-actions">
-          <button class="btn btn-red" type="button" id="goalShare"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>Compartilhar</button>
-          <button class="btn btn-ghost" type="button" id="goalDownload"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Baixar imagem</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HORÁRIOS (faixa vermelha) -->
-  <section class="hours wrap" id="horarios" aria-labelledby="hours-title">
-    <h2 id="hours-title" class="hours-title">Horários</h2>
-    <dl class="hours-row">
-      <div data-days="1,2,3,4,5"><dt>Segunda a sexta</dt><dd>05:30 – 21:00</dd></div>
-      <div data-days="6"><dt>Sábado</dt><dd>10:00 – 13:00</dd></div>
-      <div data-days="0"><dt>Domingo</dt><dd>Fechado</dd></div>
-    </dl>
-  </section>
-
   <!-- PREÇOS -->
   <section class="prices" id="precos" aria-labelledby="prices-title">
     <div class="wrap">
@@ -234,15 +167,13 @@
           <a class="btn btn-ghost js-plan" data-plan="Musculação + dança" href="#">Quero este plano</a>
         </li>
       </ul>
-      <p class="prices-note">Dúvidas sobre os planos? Fale com a gente no WhatsApp.</p>
+      <p class="prices-note">Dúvidas sobre os planos? <a href="https://wa.me/5543996394404?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20planos." target="_blank" rel="noopener">Fale com a gente no WhatsApp</a>.</p>
       <ul class="prices-chips">
         <li><a href="#agendar"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Aula experimental:</strong> agende pelo site</span></a></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Musculação é o <strong>foco da casa</strong></span></li>
       </ul>
     </div>
   </section>
 
-<div class="zone-dark">
   <!-- FERRAMENTAS GRÁTIS -->
   <section class="tools" id="ferramentas" aria-labelledby="tools-title">
     <div class="wrap">
@@ -367,7 +298,73 @@
       </div>
     </div>
   </section>
+
 </div>
+
+  <!-- META BATIDA = STORY -->
+  <section class="goals" id="meta" aria-labelledby="goals-title">
+    <div class="wrap goals-grid">
+      <div class="goals-copy">
+        <h2 id="goals-title" class="section-title">Bateu a meta?<br><span class="red">Vira story.</span></h2>
+        <p class="goals-lede">Escolha a conquista, monte o story e poste.</p>
+        <form class="goal-form" id="goalForm" novalidate>
+          <fieldset class="field">
+            <legend>Meta</legend>
+            <div class="goal-types">
+              <label class="goal-type"><input type="radio" name="tipo" value="carga" checked><span><svg class="ic" aria-hidden="true"><use href="#i-dumbbell"/></svg>Carga nova</span></label>
+              <label class="goal-type"><input type="radio" name="tipo" value="semana"><span><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Semana completa</span></label>
+              <label class="goal-type"><input type="radio" name="tipo" value="dias"><span><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg>Dias seguidos</span></label>
+              <label class="goal-type"><input type="radio" name="tipo" value="meses"><span><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg>Meses de treino</span></label>
+              <label class="goal-type"><input type="radio" name="tipo" value="kg"><span><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg>Kg a menos</span></label>
+              <label class="goal-type"><input type="radio" name="tipo" value="danca"><span><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg>Aulas de dança</span></label>
+              <label class="goal-type"><input type="radio" name="tipo" value="outra"><span><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Outra meta</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Números</legend>
+            <div id="goalFields"></div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Foto <em>(opcional)</em></legend>
+            <div class="photo-row">
+              <label class="btn btn-ghost photo-btn"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><span id="photoLabel">Escolher foto</span><input type="file" id="goalPhoto" accept="image/jpeg,image/png,image/webp"></label>
+              <button class="link-btn" type="button" id="photoClear" hidden>Remover foto</button>
+            </div>
+            <p class="fine">Fica só no seu aparelho.</p>
+          </fieldset>
+          <div class="field-row two">
+            <label class="field"><span class="label">Seu nome ou @ <em>(opcional)</em></span><input type="text" id="goalName" maxlength="26" placeholder="@seuinstagram" autocomplete="off"></label>
+            <fieldset class="field">
+              <legend>Estilo</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="tema" value="vermelho" checked><span>Vermelho</span></label>
+                <label class="chip"><input type="radio" name="tema" value="preto"><span>Preto</span></label>
+                <label class="chip"><input type="radio" name="tema" value="claro"><span>Claro</span></label>
+              </div>
+            </fieldset>
+          </div>
+        </form>
+      </div>
+      <div class="goals-preview">
+        <div class="phone"><canvas id="goalCanvas" width="1080" height="1920" role="img" aria-label="Pré-visualização do seu story de meta batida"></canvas></div>
+        <p class="form-error" id="goalError" role="alert" hidden></p>
+        <div class="story-actions">
+          <button class="btn btn-red" type="button" id="goalShare"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>Compartilhar</button>
+          <button class="btn btn-ghost" type="button" id="goalDownload"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Baixar imagem</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORÁRIOS (faixa vermelha) -->
+  <section class="hours wrap" id="horarios" aria-labelledby="hours-title">
+    <h2 id="hours-title" class="hours-title">Horários</h2>
+    <dl class="hours-row">
+      <div data-days="1,2,3,4,5"><dt>Segunda a sexta</dt><dd>05:30 – 21:00</dd></div>
+      <div data-days="6"><dt>Sábado</dt><dd>10:00 – 13:00</dd></div>
+      <div data-days="0"><dt>Domingo</dt><dd>Fechado</dd></div>
+    </dl>
+  </section>
 
   <!-- AGENDADOR -->
   <section class="booking wrap" id="agendar" aria-labelledby="booking-title">

@@ -745,3 +745,21 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
 .prices-note { margin-top: 36px; }
 .prices-chips { justify-content: flex-start; }
 @media (max-width: 900px) { .price-cards { max-width: none; } }
+
+/* =====================================================================
+   Harmonia: um bloco preto contínuo (início → ferramentas), depois o claro
+   (meta → horários → agendador). Cartão em destaque em off-white, sem rosa.
+   ===================================================================== */
+#modalidades { padding-bottom: 0; }
+.prices { margin-top: 0; background: transparent; }
+.prices + .tools { margin-top: 0; padding-top: 0; }
+.price-card.is-featured { background: var(--bone); box-shadow: 0 30px 60px -34px rgba(0, 0, 0, .9), inset 0 0 0 1px #fff; }
+.is-featured .price-name { color: var(--ink); }
+.is-featured .price-value { color: var(--ink); }
+.is-featured .price-feats { color: var(--text-2); }
+.price-card.is-featured .btn-ink { background: var(--red); color: #fff; }
+.price-card.is-featured .btn-ink:hover { background: var(--red-deep); }
+.price-value { color: #c9c9cf; }
+.prices-note a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--red-soft); }
+.goals { padding-top: var(--space); }
+.hours + .booking { margin-top: clamp(20px, 2.4vw, 28px); }
