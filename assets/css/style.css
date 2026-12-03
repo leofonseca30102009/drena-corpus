@@ -745,3 +745,23 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
 .prices-note { margin-top: 36px; }
 .prices-chips { justify-content: flex-start; }
 @media (max-width: 900px) { .price-cards { max-width: none; } }
+
+/* =====================================================================
+   Ajustes de respiro e cortes (celular e telas médias).
+   ===================================================================== */
+.prices-note { margin-top: 48px; }
+.mod-body { gap: 12px; }
+@media (max-width: 900px) {
+  .goals-grid { row-gap: 56px; }
+}
+@media (max-width: 640px) {
+  /* Dias do agendador: 4 por linha, sem nada cortado na borda. */
+  .day-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; overflow: visible; padding: 0; margin: 0; }
+  .day { flex: none; }
+  /* Cartões de modalidade mais altos: o texto fica sobre a parte escura da foto. */
+  .mod-card { aspect-ratio: 4 / 5; }
+  .mod-cards { gap: 20px; }
+  .about-facts { row-gap: 28px; }
+  .prices-chips { gap: 12px; }
+  .price-cards { gap: 20px; }
+}
