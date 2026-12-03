@@ -646,7 +646,8 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
 .status-dot { width: 11px; height: 11px; border-radius: 50%; background: #9a9aa2; }
 .status-pill.is-open .status-dot { background: #12a150; box-shadow: 0 0 0 4px rgba(18, 161, 80, .2); }
 .status-pill.is-closed .status-dot { background: var(--red); }
-#modalidades { padding-top: var(--space); }
+#modalidades { padding-block: var(--space); }
+.mod-cards { list-style: none; padding: 0; }
 .mod-cards { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .mod-card { position: relative; display: block; overflow: hidden; border-radius: var(--r-lg); text-decoration: none; isolation: isolate; aspect-ratio: 5 / 4; }
 .mod-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: grayscale(1) contrast(1.1) brightness(.8); transition: transform .8s var(--ease), filter .6s var(--ease); }
