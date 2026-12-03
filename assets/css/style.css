@@ -704,3 +704,28 @@ html { scrollbar-color: #b9b6b0 var(--paper); }
   .price-card.is-featured { order: -1; }
 }
 @media (max-width: 640px) { .prices-chips li > a, .prices-chips li:not(:has(a)) { padding: 12px 20px; border-radius: 18px; } }
+
+/* =====================================================================
+   Sobre a academia: logo após o hero, ainda na zona preta.
+   ===================================================================== */
+.about { padding-top: var(--space); }
+.about-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.about-grid > img { width: 100%; aspect-ratio: 10 / 11; object-fit: cover; border-radius: var(--r-lg); filter: grayscale(1) contrast(1.1); }
+.about-copy > p { margin-top: 22px; font-size: 18px; line-height: 1.6; color: #d6d6db; max-width: 52ch; }
+.about-copy > h2 + p { margin-top: 28px; }
+.about-facts { margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; }
+.about-facts div { padding: 4px clamp(18px, 2.4vw, 32px); border-left: 1px solid var(--line); }
+.about-facts div:first-child { padding-left: 0; border-left: 0; }
+.about-facts dt { font-size: 13.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.about-facts dd { margin: 8px 0 0; font: 800 clamp(26px, 2.6vw, 36px)/1 var(--display); text-transform: uppercase; color: #fff; white-space: nowrap; }
+.about-facts .about-sub { margin-top: 6px; font: 400 14.5px/1.3 var(--body); text-transform: none; color: var(--mute); }
+@media (max-width: 900px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .about-grid > img { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 640px) {
+  .about-facts { grid-template-columns: 1fr 1fr; row-gap: 22px; }
+  .about-facts div:nth-child(3) { grid-column: 1 / -1; padding-left: 0; border-left: 0; }
+}
+.main-nav a { white-space: nowrap; }
+.zone-dark + .booking { margin-top: var(--space); }

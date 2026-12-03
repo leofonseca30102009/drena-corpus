@@ -105,7 +105,7 @@
   if (yearEl) yearEl.textContent = String(spNow().y);
 
   /* ---------------- Revelação ao rolar ---------------- */
-  const revealEls = $$('.mod-cards, .tool, .hours, .friend-grid, .booking');
+  const revealEls = $$('.about-grid, .mod-cards, .tool, .hours, .friend-grid, .booking');
   if ('IntersectionObserver' in window) {
     revealEls.forEach(el => el.classList.add('reveal'));
     const io = new IntersectionObserver(entries => {
