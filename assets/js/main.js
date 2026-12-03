@@ -821,4 +821,16 @@
     fontsReady = true;
     queueGoalDraw();
   });
+
+  /* ---------------- Planos: chave Mensal/Anual + WhatsApp ---------------- */
+  const planPeriod = () => (document.querySelector('input[name=periodo]:checked') || {}).value || 'mensal';
+  document.querySelectorAll('input[name=periodo]').forEach(r => r.addEventListener('change', () => {
+    const anual = planPeriod() === 'anual';
+    document.querySelectorAll('.js-period').forEach(el => { el.textContent = anual ? 'No plano anual' : 'Pagamento mensal'; });
+  }));
+  document.querySelectorAll('.js-plan').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const msg = `Olá, vim pelo site e quero saber sobre o plano ${a.dataset.plan} (${planPeriod()}).`;
+    openExternal(`https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`);
+  }));
 })();
